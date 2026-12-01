@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f3ff;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 85%;
+  max-width: 1000px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.container h1 {
+  color: #6c5ce7;
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.todo {
+  background-color: #EDE9FE;
+  padding: 25px;
+  margin-bottom: 20px;
+  border: 2px solid #DDD6FE;
+  border-left: 6px solid #8B5CF6;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(108, 92, 231, 0.12);
+  transition: 0.3s;
+}
+
+.todo:hover {
+  background-color: #DDD6FE;
+  transform: translateY(-4px);
+}
+
+.todo h3 {
+  color: #39304f;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+
+
+.todo p {
+  color: #888;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+
+
+button {
+  border: none;
+  padding: 9px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+
+
+.update-btn {
+  background-color: #6c5ce7;
+  color: white;
+}
+
+.update-btn:hover {
+  background-color: #5141c5;
+}
+
+
+
+.delete-btn {
+  background-color: #ff7675;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #e55050;
+}
+
+
+
+.todo input[type="checkbox"] {
+  width: 25px;
+  height: 25px;
+  accent-color: #6C5CE7;
+  cursor: pointer;
+  vertical-align: middle;
+  margin-left: 10px;
+}
+
+
+
+.filter-buttons {
+  margin: 25px 0;
+}
+
+.filter-buttons button {
+  background-color: #e5e0ff;
+  color: #6c5ce7;
+  font-weight: bold;
+}
+
+.filter-buttons button:hover {
+  background-color: #6c5ce7;
+  color: white;
+}
+
+
+
+.filter-buttons .complete {
+  
+  color: white;
+}
+
+.filter-buttons .complete:hover {
+  background-color: #008f70;
+}
